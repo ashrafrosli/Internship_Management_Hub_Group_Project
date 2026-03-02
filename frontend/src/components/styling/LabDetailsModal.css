@@ -1,0 +1,175 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: white;
+  padding: 10px;
+  border-radius: 10px;
+  width: 90vw; /* Set to 50vw */
+  height: 90vh; /* Set to 50vh */
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  overflow-y: auto; /* Allow scrolling if content overflows */
+}
+
+.modal-content h3 {
+  text-align: center;
+  font-size: 16px;
+}
+
+.close-button {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.modal-header {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 10px;
+  flex: 1;
+}
+
+.lab-info {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-right: 10px;
+  flex: 1;
+}
+
+.lab-image {
+  width: 60px;
+  height: 60px;
+  background-color: #ddd;
+  border-radius: 50%;
+  margin-bottom: 5px;
+}
+
+.lab-contact {
+  text-align: center;
+}
+
+.lab-name {
+  font-size: 16px;
+  margin: 0;
+  margin-bottom: 5px;
+  text-decoration: underline;
+}
+
+.lab-website,
+.lab-email {
+  margin: 5px 0;
+  font-size: 12px;
+}
+
+.lab-position-title {
+  flex: 2;
+}
+
+.lab-position-title p {
+  margin-top: 10px;
+  margin-bottom: 5px;
+  font-size: 12px;
+}
+
+.lab-position-title h2 {
+  font-size: 20px;
+  margin: 0;
+  margin-bottom: 10px;
+  text-align: start;
+}
+
+.professor-info {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.professor-info > div {
+  flex: 1 1 45%;
+  margin-bottom: 5px;
+}
+
+.lab-info p {
+  margin: 3px 0;
+  font-size: 12px;
+}
+
+.lab-details-section,
+.lab-expectations {
+  margin-bottom: 10px;
+}
+
+.lab-details-section h4,
+.lab-expectations h4 {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.apply-button {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  background-color: #006C18;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  text-align: center;
+}
+
+.apply-button:hover {
+  background-color: #004d00;
+}
+
+.confirmation {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.confirmation p {
+  max-width: 300px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.confirmation div {
+  display: flex;
+  flex-direction: row;
+}
+
+.confirmation button {
+  display: block;
+  min-width: 100px;
+  padding: 10px;
+  background-color: #006C18;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  text-align: center;
+  margin-left: 10px;
+  margin-right: 10px;
+}
